@@ -104,11 +104,11 @@ By saving your logic in an abstraction, you can create modules that can be used 
 
 ## <a name="Install"></a>How To Install 
 
-1. Make sure you have Max 9 installed in your computer. And, make sure you are using a Max patch that is inside of a folder.  
+1. Make sure you have Max 9 installed on your computer, and that your Max patch is saved inside a folder.  
 
 2. Copy the files you want into the same folder as your Max patch. Each .ui version needs its plain version next to it (br.filter.lowpass.ui.1.1 uses br.filter.lowpass.1.1).
 
-3. For the version with dials, create a bpatcher object. Then, go inside of its inspector, select "choose" next to "Patcher File" and select the .ui file (for example br.filter.lowpass.ui.1.1.maxpat). Size the bpatcher to show all of the controls:
+3. For the version with dials, create a bpatcher object. Then, open its Inspector, select "choose" next to "Patcher File" and select the .ui file (for example br.filter.lowpass.ui.1.1.maxpat). Size the bpatcher to show all of the controls:
 
 | .ui version | Size |
 |---|---|
